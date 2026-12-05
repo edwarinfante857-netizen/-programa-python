@@ -2,7 +2,10 @@
 Fase 5 - Evaluación Final POA
 Problema 5: Horas trabajadas por semana y clasificación de la jornada laboral.
 
-Autor: Nombre Apellido
+#Nombre:Edwar Felipe Infante Paipa
+#Grupo: 213022_491
+#programa: Ingenieria de sistemas
+#Curso: Fundamentos de programacion
 """
 
 UMBRAL_HORAS = 40
